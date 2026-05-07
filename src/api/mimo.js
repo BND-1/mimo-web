@@ -6,10 +6,6 @@ import LEIJUN_VOICE from '../data/leijun-voice.js'
 const API_BASE = '/api/mimo'
 const API_TIMEOUT = 10000
 
-// TTS uses direct MiMo API to avoid Vercel serverless 10s timeout
-const MIMO_DIRECT = 'https://token-plan-cn.xiaomimimo.com'
-const MIMO_KEY = import.meta.env.VITE_MIMO_API_KEY
-
 // 语气节奏指令 — 所有 prompt 共用
 const RHYTHM_RULES = `
 【语气节奏 — 必须遵守】
@@ -813,11 +809,10 @@ export class MiMoClient {
 
     let response
     try {
-      response = await fetch(`${MIMO_DIRECT}/v1/chat/completions`, {
+      response = await fetch(`${API_BASE}/v1/chat/completions`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
-          'Authorization': `Bearer ${MIMO_KEY}`,
         },
         body: JSON.stringify(body),
         signal: controller.signal,
