@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --color-xiaomi-orange: #FF6900;
+  --color-xiaomi-dark: #1a1a2e;
+  --color-xiaomi-darker: #0f0f1a;
+  --color-xiaomi-light: #f5f5f7;
+  --color-mimo-purple: #7c3aed;
+  --color-mimo-blue: #3b82f6;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  height: 100dvh;
+  overflow: hidden;
+  background: var(--color-xiaomi-darker);
+  color: white;
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+  -webkit-text-size-adjust: 100%;
+}
+
+/* Three.js canvas needs touch-action: none for pinch-zoom and orbit controls */
+canvas {
+  touch-action: none !important;
+}
+
+/* Safe area for mobile notch/home indicator */
+.h-safe {
+  height: env(safe-area-inset-bottom, 0px);
+}
+
+/* Prevent overscroll bounce on iOS */
+body {
+  overscroll-behavior: none;
+  position: fixed;
+  inset: 0;
+}
+
+::selection {
+  background: var(--color-xiaomi-orange);
+  color: white;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 20px rgba(255, 105, 0, 0.3); }
+  50% { box-shadow: 0 0 40px rgba(255, 105, 0, 0.6); }
+}
+
+@keyframes danmaku {
+  0% { transform: translateX(100vw); opacity: 0; }
+  10% { opacity: 1; }
+  90% { opacity: 1; }
+  100% { transform: translateX(-100%); opacity: 0; }
+}

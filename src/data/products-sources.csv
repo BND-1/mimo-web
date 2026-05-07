@@ -1,0 +1,42 @@
+id,name,category,source_url,data_source,verified_date,notes
+mimo-ai,MiMo AI,小米大脑,https://www.mi.com,mi.com 官网导航 - 小米自研大模型,2026-04-30,小米MiMo大模型是项目核心;产品通过mi.com官方确认
+xiaomi-17,Xiaomi 17,旗舰手机,https://www.mi.com/shop/buy?product_id=21931,mi.com 商城 - 4299元起,2026-04-30,骁龙8至尊版;徕卡光学
+xiaomi-17-ultra,Xiaomi 17 Ultra,超旗舰手机,https://www.mi.com/shop/buy?product_id=22422,mi.com 商城 - 6999元起,2026-04-30,影像旗舰;1英寸主摄
+xiaomi-17-pro-max,Xiaomi 17 Pro Max,旗舰手机,https://www.mi.com/shop/buy?product_id=21936,mi.com 商城 - 5999元起,2026-04-30,大屏旗舰
+su7,SU7,电动汽车,https://www.xiaomiev.com,xiaomiev.com 小米汽车官网,2026-04-30,小米首款电动汽车;2.78秒破百
+su7-ultra,SU7 Ultra,超级跑车,https://www.xiaomiev.com,xiaomiev.com 小米汽车官网,2026-04-30,纽北最速四门车;1548马力三电机
+xiaomi-pad-8-pro,Xiaomi Pad 8 Pro,平板电脑,https://www.mi.com/shop/buy?product_id=21871,mi.com 商城 - 2899元起,2026-04-30,当前在售平板旗舰
+xiaomi-pad-8,Xiaomi Pad 8,平板电脑,https://www.mi.com/shop/buy?product_id=21872,mi.com 商城 - 2299元起,2026-04-30,当前在售平板
+mi-tv-s-pro-2026,小米电视S Pro Mini LED 2026,智能电视,https://www.mi.com/shop/buy?product_id=10050131,mi.com 商城 - 6499元起,2026-04-30,Mini LED千级分区;144Hz高刷
+redmi-k90,REDMI K90,性价比旗舰,https://www.mi.com/shop/buy?product_id=22172,mi.com 商城 - 2599元起,2026-04-30,当前在售K系列旗舰
+redmi-k90-pro-max,REDMI K90 Pro Max,旗舰手机,https://www.mi.com/shop/buy?product_id=22171,mi.com 商城 - 4199元起,2026-04-30,REDMI旗舰
+redmi-k90-max,REDMI K90 Max,性能手机,https://www.mi.com/shop/buy?product_id=23969,mi.com 商城 - 3199元起,2026-04-30,性能旗舰
+redmi-turbo-5,REDMI Turbo 5,性能手机,https://www.mi.com/shop/buy?product_id=22526,mi.com 商城 - 2299元起,2026-04-30,当前在售Turbo系列
+mix-flip-2,Xiaomi MIX Flip 2,小折叠,https://www.mi.com/shop/buy?product_id=21423,mi.com 商城 - 4999元起,2026-04-30,当前在售小折叠
+redmi-book-pro-16-2026,REDMI Book Pro 16 2026,笔记本电脑,https://www.mi.com/shop/buy?product_id=24037,mi.com 商城 - 7199元起,2026-04-30,当前在售笔记本旗舰
+xiaomi-book-pro-14,Xiaomi Book Pro 14,轻薄本,https://www.mi.com/shop/buy?product_id=23472,mi.com 商城 - 8499元起,2026-04-30,高端轻薄本
+mi-band-10,小米手环10,智能穿戴,https://www.mi.com/shop/buy?product_id=21404,mi.com 商城,2026-04-30,当前在售手环
+mi-watch-s5,Xiaomi Watch S5,智能手表,https://www.mi.com/shop/buy?product_id=23408,mi.com 商城,2026-04-30,当前在售手表旗舰
+xiaomi-buds-6,Xiaomi Buds 6,真无线耳机,https://www.mi.com/shop/buy?product_id=22419,mi.com 商城,2026-04-30,当前在售旗舰耳机
+xiaomi-buds-5-pro,Xiaomi Buds 5 Pro,真无线耳机,https://www.mi.com/shop/buy?product_id=20978,mi.com 商城,2026-04-30,50dB降噪;LHDC 5.0
+redmi-note-15-pro-plus,REDMI Note 15 Pro+,中端手机,https://www.mi.com/shop/buy?product_id=21665,mi.com 商城 - 1799元起,2026-04-30,当前在售Note系列
+redmi-k-pad-2,REDMI K Pad 2,平板电脑,https://www.mi.com/shop/buy?product_id=23974,mi.com 商城 - 3399元起,2026-04-30,游戏平板
+xiaomi-ai-glasses,小米AI眼镜,AI穿戴,https://www.mi.com/shop/buy?product_id=21399,mi.com 商城,2026-04-30,MicroLED光波导;AI实时翻译
+xiaomi-router-be3600,Xiaomi路由器 BE3600,路由器,https://www.mi.com/xiaomi-routers/be-3600,mi.com 商城 - 159元,2026-04-30,WiFi 7入门
+xiaomi-router-be6500-pro,Xiaomi路由器 BE6500 Pro,路由器,https://www.mi.com/xiaomi-routers/6500pro,mi.com 商城 - 549元,2026-04-30,WiFi 7旗舰路由
+xiaomi-smart-speaker-pro,Xiaomi 智能音箱 Pro,智能音箱,https://www.mi.com/xiaomi-smart-speaker-pro,mi.com 官网,2026-04-30,小爱同学;红外遥控
+xiaomi-sound-pro,Xiaomi Sound Pro,音箱,https://www.mi.com/speakers/sound-pro,mi.com 官网,2026-04-30,高端蓝牙音箱
+xiaomi-smart-display-6,Xiaomi智能家庭屏 6,智能音箱,https://www.mi.com/shop/buy?product_id=16311,mi.com 商城,2026-04-30,带屏智能音箱
+redmi-watch-6,REDMI Watch 6,智能手表,https://www.mi.com/shop/buy?product_id=22153,mi.com 商城,2026-04-30,性价比手表
+redmi-buds-8,REDMI Buds 8,真无线耳机,https://www.mi.com/shop/buy?product_id=23966,mi.com 商城,2026-04-30,当前在售入门耳机
+redmi-buds-8-pro,REDMI Buds 8 Pro,真无线耳机,https://www.mi.com/shop/buy?product_id=22137,mi.com 商城,2026-04-30,中端耳机
+mi-fridge-636,米家冰箱 对开636L,大家电,https://www.mi.com/shop/buy?product_id=22504,mi.com 商城 - 1949元,2026-04-30,对开门冰箱
+mi-air-conditioner,小米空调 1.5匹,大家电,https://www.mi.com/shop/buy?product_id=13143,mi.com 商城 - 1899元,2026-04-30,新1级能效
+mi-washing-machine-pro,米家三区洗衣机Pro,大家电,https://www.mi.com/shop/buy?product_id=21811,mi.com 商城 - 4699元,2026-04-30,滚筒10kg
+mi-band-9-pro,小米手环9 Pro,智能穿戴,https://www.mi.com/shop/buy?product_id=20580,mi.com 商城,2026-04-30,上一代手环Pro
+xiaomi-camera-c701,小米智能摄像机 C701,安防,https://www.mi.com/shop/search?keyword=摄像机,mi.com 商城分类页,2026-04-30,3K画质;AI人形侦测
+mi-door-lock,小米智能门锁,门锁,https://www.mi.com/shop/search?keyword=智能门锁,mi.com 商城分类页,2026-04-30,3D人脸识别
+air-purifier-5,米家空气净化器 5,空气净化,https://www.mi.com/shop/search?keyword=空气净化器,mi.com 商城分类页,2026-04-30,甲醛克星;激光传感器
+mi-projector,米家投影仪,投影,https://www.mi.com/shop/search?keyword=投影仪,mi.com 商城分类页,2026-04-30,1080P;自动对焦
+redmi-pad-2-pro,REDMI Pad 2 Pro,平板电脑,https://www.mi.com/shop/buy?product_id=22535,mi.com 商城 - 1799元起,2026-04-30,性价比平板
+redmi-pad-2-se,REDMI Pad 2 SE,平板电脑,https://www.mi.com/shop/buy?product_id=24235,mi.com 商城 - 1099元,2026-04-30,入门平板
