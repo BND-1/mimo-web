@@ -25,8 +25,7 @@ const MIMO_API_BASE = 'https://token-plan-cn.xiaomimimo.com'
 const MIMO_API_KEY = process.env.MIMO_API_KEY
 
 if (!MIMO_API_KEY) {
-  console.error('[vite] ERROR: MIMO_API_KEY not set in .env')
-  process.exit(1)
+  console.warn('[vite] WARN: MIMO_API_KEY not set — dev proxy will not work')
 }
 
 // ── Token Bucket Rate Limiter ──
